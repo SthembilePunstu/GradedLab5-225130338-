@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surname-Blender</title>
+    <link rel="stylesheet" href="surname-blender.css">
+  </head>
+  <body>
+    <h1>Mr. Surname Blender</h1>
+
+    <p class="intro">
+      Africa is the land of abundant natural resources and cultural diversity — home to many ethnic groups and tribes. 
+      Native African surnames are unique, reflective, and meaningful, rich in culture with versatile meanings and pronunciations.
+    </p>
+
+    <div>
+      <span>Surname:</span>
+      <input id="surname" type="text" size="20" />
+    </div>
+    
+    <div class="field">
+      <span>Font</span>
+      <select id="font">
+        <option>Arial</option>
+        <option>Comic Sans MS</option>
+        <option>Times New Roman</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <span>Position</span>
+      <div class="radio-group">
+        <label>
+          <input id="sequential" name="pos" type="radio" value="seq" checked />
+          Sequential
+        </label>
+        <label>
+          <input id="random" name="pos" type="radio" value="rand" />
+          Random
+        </label>
+        <label>
+          <input id="reverse" name="pos" type="radio" value="rev" />
+          Reverse
+        </label>
+      </div>
+    </div>
+
+    <!-- Text Colour: dropdown (Black, Red, Blue, Green) -->
+    <div class="field">
+      <span>Text Colour</span>
+      <select id="text-color">
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+      </select>
+    </div>
+
+    <!-- Font size: number input, placeholder "font size", default 16 -->
+    <div class="field">
+      <span>Font Size (px)</span>
+      <input id="font-size" type="number" placeholder="font size" value="16" min="8" max="120" />
+    </div>
+
+    <div>Go: <button id="blend-btn">Blend Now</button></div>
+    <div id="output"></div>
+
+    <script src="surname-blender.js"></script>
+  </body>
+</html>
